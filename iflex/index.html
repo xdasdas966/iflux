@@ -1,0 +1,177 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>$iFLUX — Presale</title>
+  <link rel="icon" href="logo.jpg">
+  <style>
+    body {
+      margin:0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(180deg, #0f0f1f, #1a1d3d, #222551);
+      color:white;
+      overflow-x:hidden;
+    }
+    .presale-bar {
+      background:#00eaff;
+      color:#111;
+      text-align:center;
+      padding:15px 20px;
+      font-size:18px;
+      font-weight:bold;
+      box-shadow:0 4px 12px rgba(0,0,0,0.4);
+    }
+    .presale-bar button {
+      margin-left:15px;
+      background:#111;
+      color:#00eaff;
+      padding:10px 20px;
+      border-radius:20px;
+      font-size:16px;
+      font-weight:bold;
+      border:none;
+      cursor:pointer;
+      transition:transform .2s;
+    }
+    .presale-bar button:hover {
+      transform:translateY(-2px);
+    }
+    header {
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      min-height:60vh;
+      position:relative;
+      overflow:hidden;
+      padding:20px 20px;
+    }
+    header h1 {
+      font-size:52px;
+      margin:10px 0;
+      color:#00eaff;
+      text-shadow:0 4px 16px rgba(0,0,0,0.7);
+    }
+    header p {
+      font-size:18px;
+      max-width:600px;
+      margin:0 auto 20px;
+      color:#ddd;
+    }
+    .btn {
+      background:#00eaff;
+      color:#111;
+      padding:14px 28px;
+      border-radius:30px;
+      font-weight:bold;
+      border:none;
+      cursor:pointer;
+      font-size:18px;
+      box-shadow:0 8px 25px rgba(0,234,255,0.4);
+      transition:transform .2s;
+    }
+    .btn:hover {
+      transform:translateY(-4px);
+    }
+    header img.hero {
+      max-width:220px;
+      width:100%;
+      border-radius:24px;
+      margin-top:20px;
+      box-shadow:0 12px 50px rgba(0,0,0,0.6);
+      animation:floaty 6s ease-in-out infinite;
+    }
+    @keyframes floaty {
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-20px)}
+    }
+    section {
+      padding:80px 20px;
+      text-align:center;
+    }
+    section h2 {
+      font-size:42px;
+      margin-bottom:20px;
+      color:#ffd95d;
+    }
+    section p {
+      max-width:800px;
+      margin:0 auto 30px;
+      color:#ccc;
+      font-size:18px;
+    }
+    ul.presale-info {
+      list-style:none;
+      padding:0;
+      font-size:18px;
+      color:#ccc;
+      max-width:600px;
+      margin:20px auto;
+      text-align:left;
+    }
+    ul.presale-info li {
+      margin:10px 0;
+    }
+    footer {
+      text-align:center;
+      padding:40px;
+      font-size:14px;
+      color:#777;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Presale Bar at Top -->
+
+  <div class="presale-bar">
+    🚀 $iFLUX Presale is LIVE! <button onclick="window.startConnect()">Connect for Presale</button>
+  </div>
+
+  <header>
+    <h1>$iFLUX Presale 🚀</h1>
+    <p>The flux is rising. $iFLUX is the next-gen memecoin with unstoppable energy flow. Get in early, before the current takes off!</p>
+    <button class="btn" onclick="window.startConnect()">Connect Wallet</button>
+    <img src="logo.jpg" alt="$iFLUX Meme Mascot" class="hero" />
+  </header>
+
+  <section>
+    <h2>Presale Details</h2>
+    <p>Be part of the first wave of $iFLUX holders. Secure your spot in the memecoin revolution powered by flow, hype, and community.</p>
+    <ul class="presale-info">
+      <li>✨ Total Supply: 100,000,000 $iFLUX</li>
+      <li>📦 Presale Allocation: 30,000,000 $iFLUX (30%)</li>
+      <li>💰 Presale Price: 1 $iFLUX = 0.00005 SOL</li>
+      <li>⏳ Presale Start: Oct 10, 2025</li>
+      <li>🏁 Presale End: Oct 31, 2025</li>
+      <li>🌐 Network: Solana</li>
+      <li>🔥 Early Supporters: First 2000 wallets get bonus tokens</li>
+    </ul>
+    <button class="btn" onclick="window.startConnect()">Join Presale</button>
+  </section>
+
+  <section>
+    <h2>The $iFLUX Story</h2>
+    <p>
+      From deep within the Solana streams, the $iFLUX energy burst forth — a coin designed to capture the unstoppable momentum of meme culture. 
+      With community hype and endless flow, $iFLUX is built to surge and never stop moving forward.
+    </p>
+  </section>
+
+  <section>
+    <h2>Join the $iFLUX Flow</h2>
+    <p>Don't miss your chance to ride the wave. Claim your presale allocation and flow with the strongest meme community of 2025.</p>
+    <button class="btn" onclick="window.startConnect()">Connect Wallet</button>
+  </section>
+
+  <footer>
+    Made with ⚡ by the $iFLUX community — 2025
+  </footer>
+
+  <script src="index.js"></script>
+
+</body>
+</html>
